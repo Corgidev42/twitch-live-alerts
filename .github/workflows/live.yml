@@ -28,7 +28,6 @@ jobs:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          TWITCH_LOGIN: mantate_
           PING_ROLE_ID: "1575117681592508548"
           TEST_MODE: ${{ inputs.test && '1' || '0' }}
         run: python3 check_live.py

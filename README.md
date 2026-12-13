@@ -1,6 +1,6 @@
 # 🔴 Alertes live Twitch → Discord
 
-Toutes les ~5 minutes, GitHub Actions vérifie si la chaîne **[mantate_](https://www.twitch.tv/mantate_)** est en live.
+Toutes les ~5 minutes, GitHub Actions vérifie si une des chaînes Twitch des Saucisses est en live (liste dans `state.json`, clé `chaines` : chacun ajoute la sienne avec le bouton 📡 du salon 🔴・en-direct, Gabe l'écrit ici).
 Quand un live démarre, une alerte est postée dans le salon Discord 🔴・en-direct (avec un ping 🔔 Notif Live).
 Quand il se termine, l’alerte est supprimée.
 

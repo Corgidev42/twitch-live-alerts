@@ -50,14 +50,14 @@ def twitch(path):
 
 
 def load_state():
-    """Ancien format (une seule chaîne, mantate_) converti au besoin."""
+    """Ancien format (une seule chaîne, vyke_et_neuneuff, ex-mantate_) converti au besoin."""
     try:
         s = json.loads(STATE_FILE.read_text())
     except (FileNotFoundError, json.JSONDecodeError):
         s = {}
     if "chaines" not in s:
         ancien = {k: v for k, v in s.items() if k != "heartbeat"} or {"live": False}
-        s = {"chaines": {"mantate_": ancien}, "heartbeat": s.get("heartbeat")}
+        s = {"chaines": {"vyke_et_neuneuff": ancien}, "heartbeat": s.get("heartbeat")}
     return s
 
 

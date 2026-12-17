@@ -2,13 +2,9 @@
  "chaines": {
   "vyke_et_neuneuff": {
    "discord_id": null,
-   "live": true,
-   "stream_id": "318632014946",
-   "message_id": "1583194901548638229",
-   "started_at": "2026-12-17T18:50:45Z",
-   "title": "machine party entre reuf",
-   "game": "Machine Party",
-   "by": "bot"
+   "live": false,
+   "last_stream_id": "318632014946",
+   "ended_at": 1797538398
   }
  },
  "heartbeat": "2026-12"

@@ -2,9 +2,13 @@
  "chaines": {
   "vyke_et_neuneuff": {
    "discord_id": null,
-   "live": false,
-   "last_stream_id": "318681010403",
-   "ended_at": 1797469277
+   "live": true,
+   "stream_id": "318629769058",
+   "message_id": "1583132481278836779",
+   "started_at": "2026-12-17T14:42:27Z",
+   "title": "on se la met sur CS !",
+   "game": "Counter-Strike",
+   "by": "bot"
   }
  },
  "heartbeat": "2026-12"

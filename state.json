@@ -2,9 +2,13 @@
  "chaines": {
   "vyke_et_neuneuff": {
    "discord_id": null,
-   "live": false,
-   "last_stream_id": "318632014946",
-   "ended_at": 1797538398
+   "live": true,
+   "stream_id": "318673157986",
+   "message_id": "1584637495084191929",
+   "started_at": "2026-12-21T18:23:03Z",
+   "title": "duo cs2 avec le poto",
+   "game": "Just Chatting",
+   "by": "bot"
   }
  },
  "heartbeat": "2026-12"

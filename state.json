@@ -2,13 +2,9 @@
  "chaines": {
   "vyke_et_neuneuff": {
    "discord_id": null,
-   "live": true,
-   "stream_id": "318693836002",
-   "message_id": "1585336351698718812",
-   "started_at": "2026-12-23T16:40:22Z",
-   "title": "cs2 avec les cops !!",
-   "game": "Counter-Strike",
-   "by": "bot"
+   "live": false,
+   "last_stream_id": "318693836002",
+   "ended_at": 1798051241
   }
  },
  "heartbeat": "2026-12"
